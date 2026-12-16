@@ -190,14 +190,14 @@ nav a:focus-visible::after {
     box-shadow: 0 4px 10px rgba(29, 78, 216, 0.25);
 }
 
-/* Hamburger Button (Hidden on Desktop) */
+/* 3-Line Hamburger Button (Hidden on Desktop) */
 .menu-toggle {
     display: none;
-    width: 40px;
-    height: 40px;
+    width: 42px;
+    height: 42px;
     padding: 0;
-    background: transparent;
-    border: none;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
     border-radius: 8px;
     color: #0f172a;
     box-shadow: none;
@@ -207,9 +207,21 @@ nav a:focus-visible::after {
     flex-shrink: 0;
 }
 
+.menu-toggle .icon-close {
+    display: none;
+}
+
+.menu-toggle[aria-expanded="true"] .icon-hamburger {
+    display: none;
+}
+
+.menu-toggle[aria-expanded="true"] .icon-close {
+    display: block;
+}
+
 .menu-toggle:hover,
 .menu-toggle:active {
-    background: #f1f5f9;
+    background: #e2e8f0;
     transform: none;
     box-shadow: none;
 }
@@ -982,7 +994,7 @@ form button[type="submit"] {
     }
 }
 
-/* Mobile Breakpoint — Compact Single-Row Header + Hamburger Drawer */
+/* Mobile Breakpoint — Compact Single-Row Header + 3-Line Menu Drawer */
 @media(max-width: 768px) {
     .top-bar {
         padding: 7px 4%;
@@ -1015,7 +1027,7 @@ form button[type="submit"] {
     }
 
     .header-actions {
-        gap: 6px;
+        gap: 8px;
     }
 
     .nav-btn {
@@ -1035,9 +1047,10 @@ form button[type="submit"] {
         flex-direction: column;
         align-items: stretch;
         background: #ffffff;
-        padding: 8px 0 4px;
+        padding: 10px 0 6px;
+        margin-top: 4px;
         border-top: 1px solid #e2e8f0;
-        gap: 2px;
+        gap: 4px;
     }
 
     nav.open {
@@ -1046,11 +1059,12 @@ form button[type="submit"] {
 
     nav a {
         margin: 0;
-        padding: 11px 8px;
-        font-size: 15px;
+        padding: 12px 10px;
+        font-size: 15.5px;
         font-weight: 600;
         color: #0f172a;
         border-radius: 8px;
+        text-align: left;
     }
 
     nav a::after {
@@ -1059,7 +1073,7 @@ form button[type="submit"] {
 
     nav a:hover,
     nav a:active {
-        background: #f1f5f9;
+        background: #eff6ff;
         color: #1d4ed8;
         text-shadow: none;
     }
@@ -1142,7 +1156,7 @@ form button[type="submit"] {
     }
 }
 
-/* Very Small Phones (360px and below) */
+/* Very Small Phones */
 @media(max-width: 390px) {
     .brand {
         gap: 7px;
@@ -1167,8 +1181,8 @@ form button[type="submit"] {
     }
 
     .menu-toggle {
-        width: 34px;
-        height: 34px;
+        width: 36px;
+        height: 36px;
     }
 }
 
