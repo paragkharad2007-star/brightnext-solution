@@ -1,3 +1,21 @@
+// Mobile 3-Line Menu Toggle
+const menuToggle = document.getElementById("menu-toggle");
+const primaryNav = document.getElementById("primary-nav");
+
+if (menuToggle && primaryNav) {
+    menuToggle.addEventListener("click", () => {
+        const isOpen = primaryNav.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    primaryNav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+            primaryNav.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
+
 // Contact Form Handling (Formspree AJAX Submission)
 const contactForm = document.getElementById("contact-form");
 
