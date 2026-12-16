@@ -12,14 +12,23 @@
 
 <body>
 
+<!-- Top Location Bar -->
+<div class="top-bar">
+    <svg class="top-bar-pin" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+        <circle cx="12" cy="10" r="3"></circle>
+    </svg>
+    <span>Your next chapter starts in Kalyan, Maharashtra</span>
+</div>
+
 <header>
     <a href="#home" class="brand" aria-label="Brightnext Infotech Solution Home">
         <img
             src="assets/brightnext-logo.jpg"
             alt="Brightnext Infotech Solution logo"
             class="brand-logo"
-            width="76"
-            height="76"
+            width="68"
+            height="68"
         >
         <div class="logo-group">
             <div class="logo">Bright<span>Next</span></div>
@@ -27,14 +36,27 @@
         </div>
     </a>
 
-    <nav>
+    <nav id="primary-nav">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#contact">Contact</a>
     </nav>
 
-    <a href="#contact" class="nav-btn">Get Started</a>
+    <div class="header-actions">
+        <a href="#contact" class="nav-btn">Enquire Now ↗</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+            <svg class="icon-hamburger" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+    </div>
 </header>
 
 <!-- HOME -->
@@ -90,7 +112,7 @@
 
     <div class="service-container">
 
-        <div class="service-card service-web" data-href="web.html" tabindex="0" role="link">
+        <div class="service-card service-web" data-href="web-development.html" tabindex="0" role="link">
             <h3>💻 Web Development</h3>
             <p>Modern, responsive and professional websites.</p>
             <div class="card-actions">
@@ -100,7 +122,7 @@
             <span class="card-link">Learn More →</span>
         </div>
 
-        <div class="service-card service-app" data-href="app.html" tabindex="0" role="link">
+        <div class="service-card service-app" data-href="app-development.html" tabindex="0" role="link">
             <h3>📱 App Development</h3>
             <p>Powerful Android and iOS mobile applications.</p>
             <div class="card-actions">
@@ -110,7 +132,7 @@
             <span class="card-link">Learn More →</span>
         </div>
 
-        <div class="service-card service-ai" data-href="ai&ml.html" tabindex="0" role="link">
+        <div class="service-card service-ai" data-href="ai-ml.html" tabindex="0" role="link">
             <h3>🤖 AI & Machine Learning</h3>
             <p>Intelligent solutions powered by AI technology.</p>
             <div class="card-actions">
@@ -120,7 +142,7 @@
             <span class="card-link">Learn More →</span>
         </div>
 
-        <div class="service-card service-software" data-href="software.html" tabindex="0" role="link">
+        <div class="service-card service-software" data-href="software-development.html" tabindex="0" role="link">
             <h3>⚙️ Software Development</h3>
             <p>Custom software solutions for businesses.</p>
             <div class="card-actions">
@@ -142,7 +164,7 @@
 
     <h2>Let's Build Something Amazing</h2>
 
-   <form id="contact-form" action="https://formspree.io/f/mrpklpwv" method="POST">
+    <form id="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
 
         <input type="text"
         name="name"
@@ -167,6 +189,7 @@
 
 </section>
 
+<!-- FOOTER -->
 <footer class="site-footer">
     <!-- Top Dark CTA Strip -->
     <div class="footer-cta-banner">
@@ -174,7 +197,7 @@
             <h2>Let's build your way forward.</h2>
             <p>Have a project in mind? Still exploring? Let's talk about your goals.</p>
         </div>
-        <a href="index.html#contact" class="footer-cta-btn">Start a conversation ↗</a>
+        <a href="#contact" class="footer-cta-btn">Start a conversation ↗</a>
     </div>
 
     <!-- Main 4-Column Footer -->
@@ -182,7 +205,7 @@
         <div class="footer-grid">
             <!-- Column 1: Brand & Location -->
             <div class="footer-col">
-                <a href="index.html#home" class="footer-brand-header">
+                <a href="#home" class="footer-brand-header">
                     <img src="assets/brightnext-logo.jpg" alt="Brightnext Infotech Solution logo" class="footer-brand-logo" width="56" height="56">
                     <div class="footer-brand-name">
                         <strong>BRIGHTNEXT</strong>
@@ -200,8 +223,8 @@
             <div class="footer-col">
                 <h4>Discover Brightnext</h4>
                 <ul>
-                    <li><a href="index.html#home">Home</a></li>
-                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
                     <li><a href="web-development.html">Web Development</a></li>
                     <li><a href="app-development.html">App Development</a></li>
                     <li><a href="ai-ml.html">AI &amp; Machine Learning</a></li>
@@ -213,10 +236,10 @@
             <div class="footer-col">
                 <h4>Here to help</h4>
                 <ul>
-                    <li><a href="index.html#contact">Contact &amp; Enquiries</a></li>
+                    <li><a href="#contact">Contact &amp; Enquiries</a></li>
                     <li><a href="https://wa.me/918424813495?text=Hi%20Brightnext%20Infotech%20Solution,%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
-                    <li><a href="index.html#services">Explore Services</a></li>
-                    <li><a href="index.html#contact">Request a Quote</a></li>
+                    <li><a href="#services">Explore Services</a></li>
+                    <li><a href="#contact">Request a Quote</a></li>
                 </ul>
             </div>
 
@@ -224,7 +247,7 @@
             <div class="footer-col">
                 <h4>One conversation. A clearer direction.</h4>
                 <p class="footer-contact-desc">Take the first step towards your digital solution.</p>
-                <a href="index.html#contact" class="footer-connect-link">Let's connect →</a>
+                <a href="#contact" class="footer-connect-link">Let's connect →</a>
                 <a href="tel:+918424813495" class="footer-contact-item">+91 84248 13495</a>
                 <a href="mailto:brightnextinfotech@gmail.com" class="footer-contact-item">brightnextinfotech@gmail.com</a>
             </div>
